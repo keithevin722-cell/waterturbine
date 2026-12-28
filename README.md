@@ -16,6 +16,8 @@ stream -> forebay pool (screen + overflow spillway) -> 1/2"–1" poly pipe down 
 |---|---|
 | `pelton_wheel.scad` | Parametric wheel, 100 mm PCD, 20 split cups. `part="top"`/`"bottom"` prints two halves without supports; bolt them together with 4× M3. |
 | `nozzle.scad` | Jet nozzle with a 1/2" barb inlet and an M3 flange. Print one per nozzle and open more as flow rises. |
+| `housing.scad` | Splash housing. The motor (NEMA 17 or 775) bolts to the back, there are 3 tangential nozzle ports, the bottom is open for drainage, it has screw-down feet, and the front cover screws on. `part="assembly"` previews the whole unit. |
+| `gcode/` | Ready-to-print CR-6 SE PETG files plus the slicer profile |
 | `design_calc.py` | Sizing: `python3 design_calc.py <head_ft> <flow_gpm> [pcd_mm]` |
 
 ## Baseline numbers (20 ft, 1 gpm)
